@@ -3,7 +3,6 @@
     <div class="card">
         <div class="card-header d-flex flex-wrap justify-content-center justify-content-xl-between">
             <div class="mb-1 mr-1">
-                <a href="{{ route('inputAspirasi') }}" class="btn btn-dark btn-sm">Input Pengaduan</a>
             </div>
         </div>
 
@@ -33,8 +32,11 @@
                                 <td>Belum ada feedback dari admin</td>
                                 <td>Menunggu</td>
                                 <td>
-                                    <button class="btn btn-sm btn-info mb-1 fas fa-eye" data-bs-toggle="modal" data-bs-target="#modalInfo"></button>
+                                    <button class="btn btn-sm btn-info mb-1 fas fa-eye" data-toggle="modal" data-target="#modalInfo"></button>
+                                    
                                 </td>
+                                @include('admin.pengaduan.modal')
+                                @include('admin.pengaduan.modalFeedback')
                             </tr>
                         </tbody>
                     </table>
