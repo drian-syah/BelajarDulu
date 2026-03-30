@@ -1,6 +1,7 @@
 <?php
 
 use App\Http\Controllers\DashboardController;
+use App\Http\Controllers\HistoryAdminController;
 use App\Http\Controllers\HistorySiswaController;
 use App\Http\Controllers\PengaduanAdminController;
 use App\Http\Controllers\PengaduanSiswaController;
@@ -13,6 +14,10 @@ Route::get('/', function () {
 Route::get('dashboard', [DashboardController::class, 'index'])->name('dashboard');
 // Menu Admin
 Route::get('admin/pengaduan', [PengaduanAdminController::class, 'index'])->name('pengaduanA');
+
+Route::get('admin/history', [HistoryAdminController::class, 'index'])->name('HistoryA');
+
+Route::get('admin/kategori', [HistoryAdminController::class, 'index'])->name('Kategori');
 
 // Menu Siswa
 Route::get('siswa/pengaduan', [PengaduanSiswaController::class, 'index'])->name('pengaduanS');

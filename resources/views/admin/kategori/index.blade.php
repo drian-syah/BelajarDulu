@@ -1,4 +1,34 @@
 @extends('components.app')
 @section('content')
-    
+<div class="card">
+        <div class="card-header d-flex flex-wrap justify-content-center justify-content-xl-between">
+            <div class="mb-1 mr-1">
+                <a href="{{ route('inputAspirasi') }}" class="btn btn-dark btn-sm">Input Pengaduan</a>
+            </div>
+        </div>
+
+            <div class="card-body">
+                <div class="table-responsive">
+                    <table class="table table-bordered table-hover" id="dataTable" width="100%" cellspacing="0">
+                        <thead class="bg-gradient-dark text-white text-center">
+                            <th>No</th>
+                            <th>Nama Kategori/th>
+                            <th class="bi bi-gear-fill"></th>
+                        </thead>
+
+                        <tbody>
+                            <tr class="text-center">
+                                <td>1</td>
+                                <td>Nama Kategori</td>
+                                <td>
+                                    <button class="btn btn-sm btn-info mb-1 fas fa-eye" data-bs-toggle="modal" data-bs-target="#modalInfo"></button>
+                                    <button class="btn btn-sm btn-info mb-1 fas fa-eye" data-bs-toggle="modal" data-bs-target="#modalCreate"></button>
+                                    <button class="btn btn-sm btn-info mb-1 fas fa-eye" data-bs-toggle="modal" data-bs-target="#modalUpdate"></button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+    </div>
 @endsection

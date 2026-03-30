@@ -3,7 +3,7 @@
     <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable modal-lg">
         <div class="modal-content">
             <div class="modal-header justify-content-between text-dark">
-                <h5 class="modal-title" id="exampleModalLabel">Filter berdasarkan
+                <h5 class="modal-title" id="exampleModalLabel">Feedback dan update status
                 </h5>
                 <button type="button" class="close" data-dismiss="modal" aria-label="Close">
                     <span aria-hidden="true" class="text-dark text-3xl">&times;</span>
@@ -54,20 +54,23 @@
                     </div>
                 @endif
             </div>
-            <form action="" method="post" enctype="multipart/form-data">
-                @csrf
-                <div class="row mb-3">
-                    <div class="col-md-10">
-                        <label class="form-label"><span class="text-danger">*</span>Feedback</label>
-                        <textarea type="text" name="feedback" class="form-control is-invalid" rows="5" value=""></textarea>
+            <div class="modal-body">
+                <form action="" method="post" enctype="multipart/form-data">
+                    @csrf
+                    <div class="row mb-3">
+                        <div class="col-12">
+                            <label class="form-label"><span class="text-danger">*</span>Feedback</label>
+                            <textarea type="text" name="feedback" class="form-control is-invalid" rows="5" value=""></textarea>
+                        </div>
                     </div>
 
-                </div>
+                    <div class="alert alert-info mt-2" role="alert">Untuk mengubah status pengaduan menjadi <b>proses</b>, silahkan isi feedback terlebih dahulu</div>
 
-                <div class="modal-footer">
-                    <button type="submit" class="btn btn-secondary btn-sm">Kirim</button>
-                </div>
-            </form>
+                    <div class="modal-footer">
+                        <button type="submit" class="btn btn-secondary btn-sm">Kirim Feedback</button>
+                    </div>
+                </form>
+            </div>
         </div>
     </div>
 </div>

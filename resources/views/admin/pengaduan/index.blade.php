@@ -33,7 +33,8 @@
                                 <td>Menunggu</td>
                                 <td>
                                     <button class="btn btn-sm btn-info mb-1 fas fa-eye" data-toggle="modal" data-target="#modalInfo"></button>
-                                    <button class="btn btn-sm btn-info mb-1 fas fa-comment" data-toggle="modal" data-target="#modalFeedback"></button>
+                                    <button class="btn btn-sm btn-primary mb-1 fas fa-comment" data-toggle="modal" data-target="#modalFeedback"></button>
+                                    <button class="btn btn-sm btn-success mb-1 fas fa-check-circle" data-toggle="modal" data-target="#modalSelesai"></button>
                                 </td>
                                 @include('admin.pengaduan.modal')
                                 @include('admin.pengaduan.modalFeedback')

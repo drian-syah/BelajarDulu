@@ -30,6 +30,20 @@
         </a>
     </li>
 
+    <li class="nav-item {{ $historyA ?? '' }}">
+        <a href="{{ route('HistoryA') }}" class="nav-link">
+            <i class="bi bi-block-history me-1"></i>
+            <span>History</span>
+        </a>
+    </li>
+
+    <li class="nav-item {{ $Kategori ?? '' }}">
+        <a href="{{ route('Kategori') }}" class="nav-link">
+            <i class="bi bi-tag me-1"></i>
+            <span>Kategori</span>
+        </a>
+    </li>
+
     <div class="sidebar-heading">
         MENU SISWA GOKILLLLLLL
     </div>
